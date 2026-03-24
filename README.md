@@ -41,7 +41,7 @@ Follow these steps in order.
 ### Step 1 — Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ChakerBelhadjAmor/E_commerce_react-.git
 cd Ecommerce
 ```
 
